@@ -8,6 +8,7 @@ Here's a list of the Playgrounds we would like to see added to this project.
 * **Collections** - a cheat sheet devoted to everything related to collections
 * **Strings** - a cheat sheet covering Strings, Unicode, and Character classes
 * **Closures** - a deep dive into Swift closures
+* **! and ? and ??, oh my!** - a guide for beginners to understand Swift optionals.
 
 # Swift Books
 
