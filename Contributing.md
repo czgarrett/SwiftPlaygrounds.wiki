@@ -26,5 +26,5 @@ We're using a simple workflow until we need to get fancier.
 * **master** branch is what gets published after we've reviewed it.
 * **develop** branch is what we're working on.
 
-You're free to create your own feature branches locally of course.  But when you want to contribute something, merge your code with your local develop branch and generate a pull request.  We'll review it as quickly as we can.
+You're free to create your own feature branches locally of course.  When you want to contribute something, make sure it's in a feature branch and then submit a pull request to the develop branch.  If you're not sure how to do that, then ping us on Slack, learn how to do it, and then edit this page with what you learned.
 
