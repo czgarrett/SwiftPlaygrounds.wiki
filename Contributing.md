@@ -12,7 +12,12 @@ Please don't hesitate to submit ideas as Github issues.  If we like the idea we'
 
 # Style
 
+## Style Guide
 We're following [this style guide](https://github.com/raywenderlich/swift-style-guide) from Ray Wenderlich's site.  It's comprehensive and geared toward readability.
+
+## Comments
+* Comments in cheat sheets should be kept to a minimum.  DO add keyword comments if you think it will help developers find the code more quickly.
+* Comments in other playgrounds should be just as verbose as needed and no more.  Don't forget to provide links to sources when appropriate.
 
 # Git workflow
 
