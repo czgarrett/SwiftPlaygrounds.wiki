@@ -14,7 +14,33 @@ Here's a list of the Playgrounds we would like to see added to this project.
 
 For each chapter in Apple's Swift books, provide a Playground that illustrates relevant concepts.
 
-(TODO:  List the chapters here)
+1. The Basics
+2. Basic Operators
+3. The Basics
+4. Basic Operators
+5. Strings and Characters
+6. Collection Types
+7. Control Flow
+8. Functions
+9. Closures
+10. Enumerations
+11. Classes and Structures
+12. Properties
+13. Methods
+14. Subscripts
+15. Inheritance
+16. Initialization
+17. Deinitialization
+18. Automatic Reference Counting
+19. Optional Chaining
+20. Error Handling
+21. Type Casting
+22. Nested Types
+23. Extensions
+24. Protocols
+25. Generics
+26. Access Control
+27. Advanced Operators
 
 # The Swift Way
 
